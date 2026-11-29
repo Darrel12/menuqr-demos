@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galletto Ristorante — Menu | Modesto, CA</title>
+<meta name="description" content="Demo QR menu for Galletto Ristorante, 1101 J St, Modesto, CA. Fast, mobile-first menu built from the restaurant's public menu.">
+<style>
+  :root{
+    --cream:#faf6ef; --ink:#1f2a1e; --green:#1e3d2b; --gold:#b98a2f;
+    --gold-soft:#e8dcc3; --card:#ffffff; --muted:#6b6f66; --line:#e5ddcb;
+    --red:#8c2f2f; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .demo-banner{background:var(--red);color:#fff;text-align:center;padding:10px 14px;
+    font-size:13px;font-weight:700;letter-spacing:.04em}
+  .demo-banner small{display:block;font-weight:500;opacity:.92;font-size:12px}
+  header.hero{background:linear-gradient(160deg,var(--green),#2c5a3c 70%,#3a6b46);
+    color:#fff;text-align:center;padding:34px 20px 26px}
+  header.hero .mark{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-soft);opacity:.9}
+  header.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:34px;line-height:1.1;margin:8px 0 4px}
+  header.hero p{opacity:.92;font-size:15px}
+  header.hero .addr{margin-top:10px;font-size:13.5px;opacity:.85}
+  header.hero .addr a{color:#fff}
+  .searchbar{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.97);
+    backdrop-filter:blur(6px);padding:10px 14px;border-bottom:1px solid var(--line)}
+  .searchbar input{width:100%;max-width:640px;display:block;margin:0 auto;padding:12px 16px;
+    border:1.5px solid var(--line);border-radius:999px;font-size:16px;background:#fff;color:var(--ink);outline:none}
+  .searchbar input:focus{border-color:var(--gold)}
+  nav.sections{position:sticky;top:57px;z-index:19;background:var(--cream);
+    overflow-x:auto;white-space:nowrap;padding:10px 12px;border-bottom:1px solid var(--line);
+    scrollbar-width:none}
+  nav.sections::-webkit-scrollbar{display:none}
+  nav.sections a{display:inline-block;margin-right:8px;padding:7px 13px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--green);text-decoration:none;
+    font-size:13.5px;font-weight:600}
+  main{max-width:680px;margin:0 auto;padding:6px 16px 40px}
+  section.menu{margin-top:26px}
+  section.menu h2{font-family:Georgia,serif;font-size:23px;color:var(--green);
+    border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:4px}
+  section.menu .sub{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .item{display:flex;justify-content:space-between;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:none}
+  .item h3{font-size:16.5px;font-weight:650}
+  .item p{font-size:14px;color:var(--muted);margin-top:2px}
+  .price{font-weight:700;font-size:16px;white-space:nowrap;color:var(--green)}
+  .price .aq{font-size:12px;color:var(--muted);font-weight:500}
+  .note{font-size:13px;color:var(--muted);font-style:italic;padding:6px 2px}
+  .qr-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    margin-top:34px;padding:22px 18px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  .qr-card img{width:190px;height:190px;image-rendering:pixelated}
+  .qr-card h2{font-family:Georgia,serif;font-size:20px;color:var(--green);margin-bottom:4px}
+  .qr-card p{font-size:14px;color:var(--muted)}
+  .qr-card .slug{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:var(--cream);
+    border:1px dashed var(--gold);border-radius:8px;padding:8px 10px;margin-top:12px;display:inline-block;color:var(--ink)}
+  footer{max-width:680px;margin:0 auto;padding:0 16px 48px;font-size:12.5px;color:var(--muted);text-align:center}
+  footer a{color:var(--green)}
+  .hidden{display:none!important}
+  @media (min-width:700px){header.hero h1{font-size:42px}}
+</style>
+</head>
+<body>
+<div class="demo-banner">⚠ DEMO — NOT THE RESTAURANT'S LIVE MENU
+  <small>Built from Galletto Ristorante's publicly listed menu to show what a $19 one-time QR menu looks like. Prices as published; confirm current prices with the restaurant.</small>
+</div>
+
+<header class="hero">
+  <div class="mark">Modesto · California</div>
+  <h1>Galletto Ristorante</h1>
+  <p>Italian-inspired cuisine in the heart of downtown Modesto. Everything made from scratch.</p>
+  <div class="addr">1101 J St, Modesto, CA 95354 · (209) 523-4500 · <a href="http://www.galletto.biz/">galletto.biz</a></div>
+</header>
+
+<div class="searchbar"><input id="q" type="search" placeholder="Search the menu — try “pasta” or “tiramisu”…" aria-label="Search menu"></div>
+
+<nav class="sections" aria-label="Menu sections">
+  <a href="#antipasti">Antipasti</a><a href="#zuppa">Zuppa e Insalata</a><a href="#pizza">Pizza</a>
+  <a href="#secondi">Secondi</a><a href="#piatti">Piatti Grande</a><a href="#contorni">Contorni</a>
+  <a href="#cocktails">Cocktails</a><a href="#dessert">Dessert</a><a href="#coffee">Coffee</a>
+</nav>
+
+<main id="menu">
+  <section class="menu" id="antipasti">
+    <h2>Antipasti</h2>
+    <div class="item"><div><h3>Frito Misto</h3><p>Calamari, red onions, green beans, olives, spicy aioli, cocktail sauce</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Steamed Mussels</h3><p>Saltspring Island mussels, white wine, butter, shallots, lemon juice, grilled baguette</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Grilled Sausage</h3><p>House-made sausage, cannellini beans, onions, bell peppers and bacon</p></div><span class="price">$12</span></div>
+    <div class="item"><div><h3>Antipasto</h3><p>Daily selection of assorted salumi and Nicolau Farms goat cheese</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Bruschetta</h3><p>Chef's daily selection</p></div><span class="price">$8</span></div>
+  </section>
+
+  <section class="menu" id="zuppa">
+    <h2>Zuppa e Insalata</h2>
+    <div class="item"><div><h3>Soup of the Day</h3><p>Daily selection, house-made</p></div><span class="price">$7</span></div>
+    <div class="item"><div><h3>Galletto</h3><p>Ratto Bros. chopped romaine, white anchovy, house-made croutons, Galletto dressing</p></div><span class="price">$9</span></div>
+    <div class="item"><div><h3>Misto Verde</h3><p>Mixed greens, red onion, fennel, Nicolau Farms goat cheese, creamy gorgonzola dressing</p></div><span class="price">$9</span></div>
+    <div class="item"><div><h3>Beet Salad</h3><p>Ratto Bros. dandelion greens, toasted almonds, Nicolau Farms goat cheese, honey oregano vinaigrette</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Butter Lettuce</h3><p>Candied walnuts, apple, tarragon &amp; gorgonzola dressing</p></div><span class="price">$10</span></div>
+  </section>
+
+  <section class="menu" id="pizza">
+    <h2>Pizza</h2>
+    <div class="item"><div><h3>Margherita</h3><p>Burrata cheese, Ratto Brothers basil, alta cucina marinara</p></div><span class="price">$13</span></div>
+    <div class="item"><div><h3>Galletto</h3><p>Salami, house-made Italian sausage, mozzarella, basil, alta cucina marinara</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Rustica</h3><p>Calabrian chiles, white anchovies, toasted almonds, Ewetopia feta and pesto cream</p></div><span class="price">$14</span></div>
+    <p class="note">Gluten-free pizza and pasta available upon request.</p>
+  </section>
+
+  <section class="menu" id="secondi">
+    <h2>Secondi</h2>
+    <div class="item"><div><h3>Chicken Fettucine</h3><p>House-made fettucine, Mary's organic chicken, broccoli rabe, crimini mushrooms, spicy marinara and parmesan</p></div><span class="price">$20</span></div>
+    <div class="item"><div><h3>Pappardelle</h3><p>House-made squid ink pappardelle, Dungeness crab, Saltspring Island mussels, E&amp;J Gallo brandy alfredo cream sauce, fresh tarragon</p></div><span class="price">$28</span></div>
+    <div class="item"><div><h3>Carbonara</h3><p>Bacon, peas, Little Tremayne's Farm quail egg, alfredo cream sauce</p></div><span class="price">$20</span></div>
+    <div class="item"><div><h3>Spaghetti</h3><p>Baby kale, pesto, sun dried tomatoes and burrata cheese</p></div><span class="price">$18</span></div>
+  </section>
+
+  <section class="menu" id="piatti">
+    <h2>Piatti Grande</h2>
+    <div class="item"><div><h3>Corvina Seabass</h3><p>Pan seared, sun-dried tomato, fennel and celery leaf quinoa, citrus beurre blanc</p></div><span class="price">$30</span></div>
+    <div class="item"><div><h3>Galletto Burger</h3><p>Certified Angus beef patty, Fiscalini white cheddar, pancetta, fried egg, arugula, chive aioli and chips</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Galletto Sandwich</h3><p>Grilled chicken, Galletto dressing, sun-dried tomato pesto, provolone, arugula and chips</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Steak Salad</h3><p>Grilled skirt steak, roasted bell peppers, grilled red onions, crispy goat cheese, balsamic vinaigrette</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Chicken</h3><p>Mary's Organic airline chicken, lentil, rainbow chard, porcini cream sauce</p></div><span class="price">$24</span></div>
+    <div class="item"><div><h3>Petite Filet</h3><p>CAB, farro, dandelions, cipollini onion and truffle butter</p></div><span class="price">$18</span></div>
+    <div class="item"><div><h3>Pork Chop</h3><p>Lightly smoked Snake River Farms 7 oz. pork chop, couscous, sautéed green beans, mostarda and chopped walnuts</p></div><span class="price">$18</span></div>
+  </section>
+
+  <section class="menu" id="contorni">
+    <h2>Contorni</h2>
+    <div class="item"><div><h3>Quinoa</h3></div><span class="price">$6</span></div>
+    <div class="item"><div><h3>Herb Risotto</h3></div><span class="price">$6</span></div>
+    <div class="item"><div><h3>Cannellini Beans</h3></div><span class="price">$6</span></div>
+    <div class="item"><div><h3>House-made Potato Chips</h3></div><span class="price">$6</span></div>
+    <div class="item"><div><h3>Roasted Pee Wee Potatoes</h3></div><span class="price">$6</span></div>
+  </section>
+
+  <section class="menu" id="cocktails">
+    <h2>Signature Cocktails</h2>
+    <div class="item"><div><h3>Apple of My Eye</h3><p>New Amsterdam gin, muddled apple, lemon juice, simple syrup, dry vermouth</p></div><span class="price">$11</span></div>
+    <div class="item"><div><h3>High Plains Drifter</h3><p>Camarena reposado tequila, fresh lime, simple syrup, honey, bitters, Campari</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Breakfast Collins</h3><p>Aged rum, muddled blackberries, fresh lemon juice, bitters, splash club soda</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Harrington Cocktail</h3><p>New Amsterdam vodka, Cointreau, yellow chartreuse, orange zest</p></div><span class="price">$10</span></div>
+  </section>
+
+  <section class="menu" id="dessert">
+    <h2>Dessert</h2>
+    <div class="item"><div><h3>Galletto Tiramisu</h3><p>Ladyfingers, mascarpone, Kahlua, dark rum, whipped cream</p></div><span class="price">$8</span></div>
+    <div class="item"><div><h3>Affogato</h3><p>House-made vanilla gelato, Lavazza espresso</p></div><span class="price">$5</span></div>
+    <div class="item"><div><h3>Cinnamon Bread Pudding</h3><p>Caramel sauce, vanilla gelato, puffed pastry tuille</p></div><span class="price">$8</span></div>
+    <div class="item"><div><h3>Peanut Butter Semifreddo</h3><p>Flourless chocolate cake, candied almonds, chocolate croutons, sea salt and caramel sauce</p></div><span class="price">$8</span></div>
+    <div class="item"><div><h3>Triple Chocolate Mousse</h3><p>White, milk &amp; dark chocolate mousse layered with flourless chocolate cake, chocolate sauce and chocolate tuille</p></div><span class="price">$8</span></div>
+  </section>
+
+  <section class="menu" id="coffee">
+    <h2>Coffee Drinks</h2>
+    <p class="sub">All drinks available in decaf.</p>
+    <div class="item"><div><h3>Drip Coffee</h3><p>Clayton's Italian Blend</p></div><span class="price">$3</span></div>
+    <div class="item"><div><h3>Espresso</h3><p>Lavazza</p></div><span class="price">$3</span></div>
+    <div class="item"><div><h3>Double Espresso</h3><p>Lavazza</p></div><span class="price">$4</span></div>
+    <div class="item"><div><h3>Cafe Correcto</h3><p>Single espresso, E&amp;J VSOP, grappa or sambuca</p></div><span class="price">$6</span></div>
+  </section>
+
+  <div class="qr-card">
+    <h2>Scan for this menu</h2>
+    <p>Print this code on tables, windows and takeout bags.</p>
+    <img src="data:image/png;base64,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" alt="QR code linking to this demo menu">
+    <div class="slug">Publish slug (not live yet): menuqr.page/galletto-modesto</div>
+    <p style="margin-top:8px">The QR above encodes the publish slug. It is a demo — the page is not live at that address until the restaurant claims it.</p>
+  </div>
+</main>
+
+<footer>
+  <p>Demo built 2026-11-29 from Galletto Ristorante's publicly listed menu
+  (<a href="https://GallettoRistorante.netwaiter.com/modesto/menu/">GallettoRistorante.netwaiter.com/modesto/menu/</a>).
+  Prices as published on that menu; the restaurant's current prices may differ.
+  This demo is not affiliated with or endorsed by Galletto Ristorante.</p>
+  <p style="margin-top:8px">Menu QR One-Time — $19 once, no subscription, no per-scan fee.
+  Built with the free QR Menu Builder.</p>
+</footer>
+
+<script>
+  // Live search filter — no server, no tracking.
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll('#menu section.menu').forEach(sec => {
+      let any = false;
+      sec.querySelectorAll('.item').forEach(it => {
+        const hit = !term || it.textContent.toLowerCase().includes(term);
+        it.classList.toggle('hidden', !hit);
+        if (hit) any = true;
+      });
+      sec.classList.toggle('hidden', !any);
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urbano California Bistro — Menu | Modesto, CA</title>
+<meta name="description" content="Demo QR menu for Urbano California Bistro, 1016 H St, Modesto, CA. Fast, mobile-first menu built from the restaurant's public menu.">
+<style>
+  :root{
+    --cream:#faf6ef; --ink:#1f2a1e; --green:#6e1f1f; --gold:#d9a441;
+    --gold-soft:#e8dcc3; --card:#ffffff; --muted:#6b6f66; --line:#e5ddcb;
+    --red:#8c2f2f; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .demo-banner{background:var(--red);color:#fff;text-align:center;padding:10px 14px;
+    font-size:13px;font-weight:700;letter-spacing:.04em}
+  .demo-banner small{display:block;font-weight:500;opacity:.92;font-size:12px}
+  header.hero{background:linear-gradient(160deg,var(--green),#8c2f2f 70%,#a8432f);
+    color:#fff;text-align:center;padding:34px 20px 26px}
+  header.hero .mark{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-soft);opacity:.9}
+  header.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:34px;line-height:1.1;margin:8px 0 4px}
+  header.hero p{opacity:.92;font-size:15px}
+  header.hero .addr{margin-top:10px;font-size:13.5px;opacity:.85}
+  header.hero .addr a{color:#fff}
+  .searchbar{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.97);
+    backdrop-filter:blur(6px);padding:10px 14px;border-bottom:1px solid var(--line)}
+  .searchbar input{width:100%;max-width:640px;display:block;margin:0 auto;padding:12px 16px;
+    border:1.5px solid var(--line);border-radius:999px;font-size:16px;background:#fff;color:var(--ink);outline:none}
+  .searchbar input:focus{border-color:var(--gold)}
+  nav.sections{position:sticky;top:57px;z-index:19;background:var(--cream);
+    overflow-x:auto;white-space:nowrap;padding:10px 12px;border-bottom:1px solid var(--line);
+    scrollbar-width:none}
+  nav.sections::-webkit-scrollbar{display:none}
+  nav.sections a{display:inline-block;margin-right:8px;padding:7px 13px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--green);text-decoration:none;
+    font-size:13.5px;font-weight:600}
+  main{max-width:680px;margin:0 auto;padding:6px 16px 40px}
+  section.menu{margin-top:26px}
+  section.menu h2{font-family:Georgia,serif;font-size:23px;color:var(--green);
+    border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:4px}
+  section.menu .sub{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .item{display:flex;justify-content:space-between;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:none}
+  .item h3{font-size:16.5px;font-weight:650}
+  .item p{font-size:14px;color:var(--muted);margin-top:2px}
+  .price{font-weight:700;font-size:16px;white-space:nowrap;color:var(--green)}
+  .price .aq{font-size:12px;color:var(--muted);font-weight:500}
+  .note{font-size:13px;color:var(--muted);font-style:italic;padding:6px 2px}
+  .qr-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    margin-top:34px;padding:22px 18px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  .qr-card img{width:190px;height:190px;image-rendering:pixelated}
+  .qr-card h2{font-family:Georgia,serif;font-size:20px;color:var(--green);margin-bottom:4px}
+  .qr-card p{font-size:14px;color:var(--muted)}
+  .qr-card .slug{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:var(--cream);
+    border:1px dashed var(--gold);border-radius:8px;padding:8px 10px;margin-top:12px;display:inline-block;color:var(--ink)}
+  footer{max-width:680px;margin:0 auto;padding:0 16px 48px;font-size:12.5px;color:var(--muted);text-align:center}
+  footer a{color:var(--green)}
+  .hidden{display:none!important}
+  @media (min-width:700px){header.hero h1{font-size:42px}}
+</style>
+</head>
+<body>
+<div class="demo-banner">⚠ DEMO — NOT THE RESTAURANT'S LIVE MENU
+  <small>Built from Urbano California Bistro's publicly listed menu to show what a $19 one-time QR menu looks like. Prices as published; confirm current prices with the restaurant.</small>
+</div>
+
+<header class="hero">
+  <div class="mark">Modesto · California</div>
+  <h1>Urbano California Bistro</h1>
+  <p>California cuisine meets a fusion of eastern and western flavors — with Salsa Tuesdays, Bachata Thursdays and Latin Night Saturdays.</p>
+  <div class="addr">1016 H St, Modesto, CA 95354 · (209) 622-1108 · <a href="https://urbanocaliforniabistro.com/">urbanocaliforniabistro.com</a></div>
+</header>
+
+<div class="searchbar"><input id="q" type="search" placeholder="Search the menu — try “ceviche” or “molcajete”…" aria-label="Search menu"></div>
+
+<nav class="sections" aria-label="Menu sections">
+  <a href="#starters">Starters</a><a href="#soups">Soups &amp; Salads</a><a href="#fajitas">Fajitas &amp; Molcajete</a><a href="#tacos">Tacos &amp; Enchiladas</a><a href="#chefs">Chef's Corner</a><a href="#lunch">Lunch · Mon–Fri 11–3</a><a href="#drinks">Margaritas &amp; Drinks</a>
+</nav>
+
+<main id="menu">
+  <section class="menu" id="starters">
+    <h2>Starters</h2>
+    <div class="item"><div><h3>Guacamole</h3><p>Onions, tomatoes, jalapeños, cilantro</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Queso Blanco</h3><p>Blended cheeses, spices, pico — add chorizo +$4</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Nachos</h3><p>Steak, chicken, brisket or carnitas, grilled jalapeños, pico, sour cream, guacamole</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Classic Ceviche</h3><p>Ginger, orange, lime, yellow pepper, pico</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Shrimp Ceviche</h3><p>Orange, serrano, onion, avocado, citrus</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Octopus Ceviche</h3><p>Orange, red onion, cucumber, serrano, cilantro, red pepper, avocado, lime, agave</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Elotes Locos</h3><p>Corn on the cob, queso fresco, chili salsa</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Urbano Wings</h3><p>Slowly smoked then grilled, celery, spicy ranch</p></div><span class="price">$12</span></div>
+    <div class="item"><div><h3>Crispy Garlic Chipotle Shrimp</h3><p>Cilantro, scallions, shredded lettuce</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Julia's Mexican Pizza</h3><p>Chicken or chorizo, beans, cheese, avocado, cream, heirloom tomato, olives, jalapeño</p></div><span class="price">$18</span></div>
+    </section>
+
+  <section class="menu" id="soups">
+    <h2>Soups &amp; Salads</h2>
+    <div class="item"><div><h3>Pozole</h3><p>Braised pork, hominy, red chili broth, pork cracklings, radish, onion, lime</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Chicken Tortilla Soup</h3><p>Shredded chicken, tomato, spiced broth, cilantro, crema, avocado, crispy tortilla</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Texas Chili</h3><p>Slow cooked beef, 7 chilis, crema, cheese, onions, jalapeño</p></div><span class="price">$11</span></div>
+    <div class="item"><div><h3>Taco Salad</h3><p>Crispy taco shell, shredded chicken, refried beans, lettuce, grilled onions, avocado, tomatoes, black olives, chipotle ranch</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Urbano Chopped Salad</h3><p>Romaine, red onion, tomato, avocado, cucumber, grilled corn, black beans, pepitas, crispy tortilla strips, spicy ranch</p></div><span class="price">$15</span></div>
+    <div class="item"><div><h3>Shrimp Salad</h3><p>Romaine, cherry tomatoes, corn, cucumber, grilled shrimp, charred zucchini vinaigrette</p></div><span class="price">$18</span></div>
+    <div class="item"><div><h3>Fajita Salad</h3><p>Grilled steak or chicken, sautéed peppers and onions, romaine, avocado, cotija cheese, citrus vinaigrette</p></div><span class="price">$18</span></div>
+    <div class="item"><div><h3>Texas BBQ Salad</h3><p>Smoked brisket, shredded lettuce, grilled corn, tomato, avocado, cucumber, crispy onions, smoked BBQ dressing</p></div><span class="price">$18</span></div>
+    </section>
+
+  <section class="menu" id="fajitas">
+    <h2>Fajitas &amp; Molcajete</h2>
+    <div class="item"><div><h3>Fajitas — Steak</h3><p>Sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$27</span></div>
+    <div class="item"><div><h3>Fajitas — Chicken</h3><p>Sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$24</span></div>
+    <div class="item"><div><h3>Fajitas — Carnitas</h3><p>Sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$24</span></div>
+    <div class="item"><div><h3>Fajitas — Shrimp</h3><p>Sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$27</span></div>
+    <div class="item"><div><h3>Fajitas — Vegetable</h3><p>Sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$21</span></div>
+    <div class="item"><div><h3>Fajitas — Combo</h3><p>Any combination, sautéed peppers and onions, rice, beans, tortillas</p></div><span class="price">$27</span></div>
+    <div class="item"><div><h3>Molcajete</h3><p>Sizzling molcajete, grilled steak, chicken and shrimp, molcajete salsa, sautéed onions, poblano peppers, grilled squash, Oaxaca cheese, rice, beans, tortillas</p></div><span class="price">$43</span></div>
+    </section>
+
+  <section class="menu" id="tacos">
+    <h2>Tacos &amp; Enchiladas</h2>
+    <p class="sub">Served with rice and your choice of refried, charro or black beans.</p>
+    <div class="item"><div><h3>2 Crispy or Soft Tacos</h3><p>Braised chicken, grilled chicken, fried chicken, grilled steak, shredded beef, ground beef, smoked brisket, carnitas, grilled shrimp, crispy fish, octopus, mushroom or vegetable</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Birria Tacos</h3><p>Chicken or shredded beef with consommé rojo</p></div><span class="price">$18</span></div>
+    <div class="item"><div><h3>Al Pastor Tacos</h3><p>Marinated pork, Al Pastor sauce, fresh pineapple</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Chicken Spinach Enchiladas</h3><p>Red guajillo chili sauce, sautéed garlic spinach, onions, blended cheeses</p></div><span class="price">$19</span></div>
+    <div class="item"><div><h3>Shredded Beef Enchiladas</h3><p>Red chili sauce, blended cheeses</p></div><span class="price">$19</span></div>
+    <div class="item"><div><h3>Shredded Chicken Enchiladas</h3><p>Green tomatillo sauce, blended cheeses</p></div><span class="price">$18</span></div>
+    <div class="item"><div><h3>Bean Enchiladas</h3><p>Beans with ranchero sauce</p></div><span class="price">$15</span></div>
+    </section>
+
+  <section class="menu" id="chefs">
+    <h2>Chef's Corner</h2>
+    <div class="item"><div><h3>Papas Bravas</h3><p>Chipotle aioli, lime crema, cilantro sauce</p></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Wood-Fired Shrimp &amp; Chorizo</h3><p>Cherry tomato, pearl onion, corn, cilantro rice, mango</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Seafood Salpicon Tostada</h3><p>Shrimp, scallops, avocado, habanero sauce</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Ancho-Grilled Pork Belly</h3><p>Cauliflower purée, salsa macha, cebollitas, cashews</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Mezcal Marinated Ribeye</h3><p>Caramelized onions, grilled panela cheese, cilantro chimichurri</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Grilled Oysters</h3><p>With chorizo butter, cilantro and lemon — 6 for $19 · 12 for $31</p></div><span class="price">$19</span></div>
+    <div class="item"><div><h3>Grilled Halibut Al Pastor</h3><p>Grilled pineapple, cilantro paste, housemade tortilla</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Spicy Baja Crab Cake</h3><p>Smoked lime aioli, avocado, apple relish</p></div><span class="price">$20</span></div>
+    </section>
+
+  <section class="menu" id="lunch">
+    <h2>Lunch · Mon–Fri 11–3</h2>
+    <div class="item"><div><h3>Pork Belly Torta</h3><p>Black beans, avocado, pickled onions, garlic crema, lettuce, jalapeños, cilantro, chipotle ginger sauce</p></div><span class="price">$15</span></div>
+    <div class="item"><div><h3>Chicken Milanesa</h3><p>Fried chicken, cotija cheese, refried beans, pickled serranos, avocado, pipian crema, lettuce, shaved red onion, cilantro</p></div><span class="price">$15</span></div>
+    <div class="item"><div><h3>The Urbano Bowl</h3><p>Choice of meat and beans over cilantro lime rice, melted cheese, guacamole, sour cream, pico, shredded lettuce</p></div><span class="price">$13</span></div>
+    <div class="item"><div><h3>Green Chili Cheeseburger</h3><p>White American cheese, lime &amp; garlic aioli, pickled onions</p></div><span class="price">$13</span></div>
+    <div class="item"><div><h3>Grilled Salmon</h3><p>Ancho &amp; cashew crusted, creamy rice, tomatillo sauce</p></div><span class="price">$26</span></div>
+    <div class="item"><div><h3>Smoked 72-Hour Short Rib</h3><p>Chipotle sauce, poblano &amp; potato purée, grilled veggies</p></div><span class="price">$26</span></div>
+    <div class="item"><div><h3>Carne Tampiqueña</h3><p>Grilled steak, cheese enchiladas, black beans, avocado salad, cilantro butter</p></div><span class="price">$30</span></div>
+    <div class="item"><div><h3>Texas Platter</h3><p>Brisket &amp; ribs, grilled corn, charro beans, tortillas</p></div><span class="price">$33</span></div>
+    </section>
+
+  <section class="menu" id="drinks">
+    <h2>Margaritas &amp; Drinks</h2>
+    <div class="item"><div><h3>Margaritas de la Casa</h3><p>Regular $13 · Grande $20 · One and Only $38</p></div><span class="price">$13</span></div>
+    <div class="item"><div><h3>Sangria</h3><p>Urbano sangria mix, orange, lime, seasonal fruit, red or white</p></div><span class="price">$15</span></div>
+    <div class="item"><div><h3>Seasonal Mojito</h3><p>Rum, seasonal fruit, mint, lime</p></div><span class="price">$15</span></div>
+    <div class="item"><div><h3>Micheladas</h3><p>Mexican bloody mary with Pacifico beer</p></div><span class="price">$13</span></div>
+    <div class="item"><div><h3>Urbano Old Fashioned</h3><p>Maker's Mark, mezcal, Grand Marnier, bitters</p></div><span class="price">$19</span></div>
+    <div class="item"><div><h3>Mama Coco</h3><p>Tequila, passion fruit, agave, Grand Marnier</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Mezcal Mule</h3><p>Mezcal, tamarindo, tonic water, pinch of salt, muddle serrano, lime</p></div><span class="price">$15</span></div>
+    </section>
+
+  <div class="qr-card">
+    <h2>Scan for this menu</h2>
+    <p>Print this code on tables, windows and takeout bags.</p>
+    <img src="data:image/png;base64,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" alt="QR code linking to this demo menu">
+    <div class="slug">Publish slug (not live yet): menuqr.page/urbano-modesto</div>
+    <p style="margin-top:8px">The QR above encodes the publish slug. It is a demo — the page is not live at that address until the restaurant claims it.</p>
+  </div>
+</main>
+
+<footer>
+  <p>Demo built 2026-11-29 from Urbano California Bistro's publicly listed menu (<a href="https://www.urbano116.com/_files/ugd/cc6d55_93741936350a421b85ee0f299899b05a.pdf">urbano116.com — restaurant's printed menu (PDF)</a>). Prices as published on that menu; the restaurant's current prices may differ. This demo is not affiliated with or endorsed by Urbano California Bistro.</p>
+  <p style="margin-top:8px">Menu QR One-Time — $19 once, no subscription, no per-scan fee.
+  Built with the free QR Menu Builder.</p>
+</footer>
+
+<script>
+  // Live search filter — no server, no tracking.
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll('#menu section.menu').forEach(sec => {
+      let any = false;
+      sec.querySelectorAll('.item').forEach(it => {
+        const hit = !term || it.textContent.toLowerCase().includes(term);
+        it.classList.toggle('hidden', !hit);
+        if (hit) any = true;
+      });
+      sec.classList.toggle('hidden', !any);
+    });
+  });
+</script>
+</body>
+</html>

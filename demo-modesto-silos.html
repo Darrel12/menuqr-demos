@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modesto Silos — Menu | Modesto, CA</title>
+<meta name="description" content="Demo QR menu for Modesto Silos, 320 Madonia Ave, Modesto, CA. Fast, mobile-first menu built from the restaurant's public menu.">
+<style>
+  :root{
+    --cream:#faf6ef; --ink:#1f2a1e; --green:#3d2b1f; --gold:#d9a441;
+    --gold-soft:#e8dcc3; --card:#ffffff; --muted:#6b6f66; --line:#e5ddcb;
+    --red:#8c2f2f; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .demo-banner{background:var(--red);color:#fff;text-align:center;padding:10px 14px;
+    font-size:13px;font-weight:700;letter-spacing:.04em}
+  .demo-banner small{display:block;font-weight:500;opacity:.92;font-size:12px}
+  header.hero{background:linear-gradient(160deg,var(--green),#5c3a21 70%,#7a4a26);
+    color:#fff;text-align:center;padding:34px 20px 26px}
+  header.hero .mark{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-soft);opacity:.9}
+  header.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:34px;line-height:1.1;margin:8px 0 4px}
+  header.hero p{opacity:.92;font-size:15px}
+  header.hero .addr{margin-top:10px;font-size:13.5px;opacity:.85}
+  header.hero .addr a{color:#fff}
+  .searchbar{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.97);
+    backdrop-filter:blur(6px);padding:10px 14px;border-bottom:1px solid var(--line)}
+  .searchbar input{width:100%;max-width:640px;display:block;margin:0 auto;padding:12px 16px;
+    border:1.5px solid var(--line);border-radius:999px;font-size:16px;background:#fff;color:var(--ink);outline:none}
+  .searchbar input:focus{border-color:var(--gold)}
+  nav.sections{position:sticky;top:57px;z-index:19;background:var(--cream);
+    overflow-x:auto;white-space:nowrap;padding:10px 12px;border-bottom:1px solid var(--line);
+    scrollbar-width:none}
+  nav.sections::-webkit-scrollbar{display:none}
+  nav.sections a{display:inline-block;margin-right:8px;padding:7px 13px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--green);text-decoration:none;
+    font-size:13.5px;font-weight:600}
+  main{max-width:680px;margin:0 auto;padding:6px 16px 40px}
+  section.menu{margin-top:26px}
+  section.menu h2{font-family:Georgia,serif;font-size:23px;color:var(--green);
+    border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:4px}
+  section.menu .sub{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .item{display:flex;justify-content:space-between;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:none}
+  .item h3{font-size:16.5px;font-weight:650}
+  .item p{font-size:14px;color:var(--muted);margin-top:2px}
+  .price{font-weight:700;font-size:16px;white-space:nowrap;color:var(--green)}
+  .price .aq{font-size:12px;color:var(--muted);font-weight:500}
+  .note{font-size:13px;color:var(--muted);font-style:italic;padding:6px 2px}
+  .qr-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    margin-top:34px;padding:22px 18px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  .qr-card img{width:190px;height:190px;image-rendering:pixelated}
+  .qr-card h2{font-family:Georgia,serif;font-size:20px;color:var(--green);margin-bottom:4px}
+  .qr-card p{font-size:14px;color:var(--muted)}
+  .qr-card .slug{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;background:var(--cream);
+    border:1px dashed var(--gold);border-radius:8px;padding:8px 10px;margin-top:12px;display:inline-block;color:var(--ink)}
+  footer{max-width:680px;margin:0 auto;padding:0 16px 48px;font-size:12.5px;color:var(--muted);text-align:center}
+  footer a{color:var(--green)}
+  .hidden{display:none!important}
+  @media (min-width:700px){header.hero h1{font-size:42px}}
+</style>
+</head>
+<body>
+<div class="demo-banner">⚠ DEMO — NOT THE RESTAURANT'S LIVE MENU
+  <small>Built from Modesto Silos's publicly listed menu to show what a $19 one-time QR menu looks like. Prices as published; confirm current prices with the restaurant.</small>
+</div>
+
+<header class="hero">
+  <div class="mark">Modesto · California</div>
+  <h1>Modesto Silos</h1>
+  <p>Breakfast, cafecito, dinner and cocktails in a 1939 Modesto landmark — a place where everyone belongs.</p>
+  <div class="addr">320 Madonia Ave, Modesto, CA 95350 · (209) 405-3478 · <a href="https://modestosilos.com/">modestosilos.com</a></div>
+</header>
+
+<div class="searchbar"><input id="q" type="search" placeholder="Search the menu — try “chilaquiles” or “tres leches”…" aria-label="Search menu"></div>
+
+<nav class="sections" aria-label="Menu sections">
+  <a href="#cafecito">Cafecito &amp; Hot Drinks</a><a href="#signature">Signature Drinks</a><a href="#breakfast">Breakfast</a><a href="#bites">All-Day Bites</a><a href="#dinner">Dinner</a><a href="#sides">Sides &amp; Desserts</a><a href="#bar">Bar</a>
+</nav>
+
+<main id="menu">
+  <section class="menu" id="cafecito">
+    <h2>Cafecito &amp; Hot Drinks</h2>
+    <div class="item"><div><h3>Espresso Double</h3></div><span class="price">$2.00</span></div>
+    <div class="item"><div><h3>Regular Coffee</h3></div><span class="price">$3.99</span></div>
+    <div class="item"><div><h3>Decaf Coffee</h3></div><span class="price">$3.99</span></div>
+    <div class="item"><div><h3>Americano</h3></div><span class="price">$4.00</span></div>
+    <div class="item"><div><h3>Cortado</h3></div><span class="price">$4.50</span></div>
+    <div class="item"><div><h3>Macchiato</h3></div><span class="price">$5.00</span></div>
+    <div class="item"><div><h3>Mi Abuelita Hot Chocolate</h3></div><span class="price">$5.00</span></div>
+    <div class="item"><div><h3>Cappuccino</h3></div><span class="price">$6.00</span></div>
+    <div class="item"><div><h3>Latte</h3></div><span class="price">$6.00</span></div>
+    <div class="item"><div><h3>Caramel Macchiato</h3></div><span class="price">$6.50</span></div>
+    <div class="item"><div><h3>Dirty Chai Latte</h3></div><span class="price">$6.50</span></div>
+    <div class="item"><div><h3>Mi Abuelita Mocha</h3></div><span class="price">$7.00</span></div>
+    </section>
+
+  <section class="menu" id="signature">
+    <h2>Signature Drinks</h2>
+    <div class="item"><div><h3>Besito Latte</h3></div><span class="price">$7.00</span></div>
+    <div class="item"><div><h3>Cloud Sweet Melody Berry</h3></div><span class="price">$6.50</span></div>
+    <div class="item"><div><h3>Caramel Mazapan Matcha Latte</h3></div><span class="price">$7.00</span></div>
+    <div class="item"><div><h3>Silos Iced Oatmilk Shaken Espresso</h3></div><span class="price">$7.00</span></div>
+    <div class="item"><div><h3>Brown Sugar Latte</h3></div><span class="price">$6.50</span></div>
+    <div class="item"><div><h3>Mi Amorcito Latte</h3></div><span class="price">$7.00</span></div>
+    <div class="item"><div><h3>Strawberry Abuelita Mocha</h3></div><span class="price">$7.50</span></div>
+    <div class="item"><div><h3>Cold Brew</h3></div><span class="price">$4.00</span></div>
+    <div class="item"><div><h3>Matcha</h3></div><span class="price">$6.00</span></div>
+    </section>
+
+  <section class="menu" id="breakfast">
+    <h2>Breakfast</h2>
+    <div class="item"><div><h3>Bagel and Cream Cheese</h3></div><span class="price">$7.99</span></div>
+    <div class="item"><div><h3>Fresh Fruit Bowl</h3></div><span class="price">$7.99</span></div>
+    <div class="item"><div><h3>Avocado Toast</h3><p>Add egg +$2.99 · Add bacon +$3.99</p></div><span class="price">$9.99</span></div>
+    <div class="item"><div><h3>Breakfast Sandwich</h3></div><span class="price">$11.99</span></div>
+    <div class="item"><div><h3>Chorizo Breakfast Burrito</h3></div><span class="price">$11.99</span></div>
+    <div class="item"><div><h3>Pancake and Eggs Breakfast</h3></div><span class="price">$13.99</span></div>
+    <div class="item"><div><h3>Veggie Omelette</h3></div><span class="price">$14.99</span></div>
+    <div class="item"><div><h3>Chilaquiles</h3><p>Green or red (spicy)</p></div><span class="price">$19.99</span></div>
+    <div class="item"><div><h3>Huevos Rancheros</h3></div><span class="price">$19.99</span></div>
+    <div class="item"><div><h3>Mexican Omelette</h3><p>Choice of chorizo or asada; served with country potatoes</p></div><span class="price">$19.99</span></div>
+    </section>
+
+  <section class="menu" id="bites">
+    <h2>All-Day Bites</h2>
+    <div class="item"><div><h3>Tacos</h3><p>Asada or chicken; corn, flour, or lettuce wrap</p></div><span class="price">$4.99</span></div>
+    <div class="item"><div><h3>Nacho Fries</h3><p>Add asada or chicken +$3.99</p></div><span class="price">$11.99</span></div>
+    <div class="item"><div><h3>Nachos</h3><p>Add asada or chicken +$3.99</p></div><span class="price">$12.99</span></div>
+    <div class="item"><div><h3>Fajita Quesadilla</h3><p>Choice of chicken or beef</p></div><span class="price">$13.99</span></div>
+    <div class="item"><div><h3>The Silos Wings</h3><p>Mango Habanero, Barbecue, or Buffalo</p></div><span class="price">$14.99</span></div>
+    <div class="item"><div><h3>Guacamole &amp; Chicharron</h3></div><span class="price">$14.99</span></div>
+    </section>
+
+  <section class="menu" id="dinner">
+    <h2>Dinner</h2>
+    <div class="item"><div><h3>Chicken Piccata</h3></div><span class="price">$26.99</span></div>
+    <div class="item"><div><h3>Blackened Salmon, 7 oz</h3></div><span class="price">$27.99</span></div>
+    <div class="item"><div><h3>Ribeye Steak, 12 oz</h3></div><span class="price">$49.99</span></div>
+    <div class="item"><div><h3>Filet Mignon, 8 oz</h3></div><span class="price">$54.99</span></div>
+    <div class="item"><div><h3>Surf &amp; Turf</h3><p>Filet mignon with shrimp</p></div><span class="price">$64.99</span></div>
+    <div class="item"><div><h3>The Silos Burger</h3><p>Choice of fries or onion rings</p></div><span class="price">$15.99</span></div>
+    <div class="item"><div><h3>Spicy Chicken Sandwich</h3><p>Choice of fries or onion rings</p></div><span class="price">$15.99</span></div>
+    <div class="item"><div><h3>Club Sandwich</h3><p>Choice of fries or onion rings</p></div><span class="price">$15.99</span></div>
+    <div class="item"><div><h3>House Salad</h3><p>Add chicken +$4.99</p></div><span class="price">$13.99</span></div>
+    <div class="item"><div><h3>Caesar Salad</h3></div><span class="price">$15.99</span></div>
+    </section>
+
+  <section class="menu" id="sides">
+    <h2>Sides &amp; Desserts</h2>
+    <div class="item"><div><h3>Fries</h3></div><span class="price">$6.99</span></div>
+    <div class="item"><div><h3>Onion Rings</h3></div><span class="price">$9.99</span></div>
+    <div class="item"><div><h3>Garlic Mashed Potatoes</h3></div><span class="price">$12.99</span></div>
+    <div class="item"><div><h3>Asparagus</h3></div><span class="price">$12.99</span></div>
+    <div class="item"><div><h3>Brussels Sprouts</h3></div><span class="price">$12.99</span></div>
+    <div class="item"><div><h3>Churros Los Silos</h3></div><span class="price">$10.99</span></div>
+    <div class="item"><div><h3>Tres Leches</h3></div><span class="price">$12.99</span></div>
+    <div class="item"><div><h3>Five-Layer Chocolate Cake</h3></div><span class="price">$14.99</span></div>
+    </section>
+
+  <section class="menu" id="bar">
+    <h2>Bar</h2>
+    <p class="sub">Happy Hour every day 2–5 PM: $6 well drinks &amp; beer, $4 off wings &amp; nachos.</p>
+    <div class="item"><div><h3>Mimosas</h3></div><span class="price">$10</span></div>
+    <div class="item"><div><h3>Carlos Margarita</h3><p>Tequila · Lime · Orange liqueur</p></div><span class="price">$14</span></div>
+    <div class="item"><div><h3>Dragon Fruit Hugo Spritz</h3><p>Dragon fruit · Flower liqueur · Prosecco · Soda · Mint</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Silos Hibiscus Old Fashioned</h3><p>Basil Hayden · Hibiscus · Orange bitters · Orange peel</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Aaron's Mezcal Old Fashioned</h3><p>Mezcal · Hibiscus · Orange bitters · Orange peel</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Modesto Berries Silos</h3><p>Bombay gin · Raspberry liqueur · Berries · Lemon · Soda</p></div><span class="price">$16</span></div>
+    <div class="item"><div><h3>Nutella Martini</h3><p>Vanilla vodka · Milk · Nutella · Hazelnuts</p></div><span class="price">$17</span></div>
+    <div class="item"><div><h3>Pistachio Espresso Martini</h3><p>Tito's · Espresso · Coffee liqueur · Pistachio · Cream</p></div><span class="price">$17</span></div>
+    </section>
+
+  <div class="qr-card">
+    <h2>Scan for this menu</h2>
+    <p>Print this code on tables, windows and takeout bags.</p>
+    <img src="data:image/png;base64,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" alt="QR code linking to this demo menu">
+    <div class="slug">Publish slug (not live yet): menuqr.page/modesto-silos</div>
+    <p style="margin-top:8px">The QR above encodes the publish slug. It is a demo — the page is not live at that address until the restaurant claims it.</p>
+  </div>
+</main>
+
+<footer>
+  <p>Demo built 2026-11-29 from Modesto Silos's publicly listed menu (<a href="https://modestosilos.com/menus#food">modestosilos.com/menus — Rev 3, Oct 15, 2026</a>). Prices as published on that menu; the restaurant's current prices may differ. This demo is not affiliated with or endorsed by Modesto Silos.</p>
+  <p style="margin-top:8px">Menu QR One-Time — $19 once, no subscription, no per-scan fee.
+  Built with the free QR Menu Builder.</p>
+</footer>
+
+<script>
+  // Live search filter — no server, no tracking.
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll('#menu section.menu').forEach(sec => {
+      let any = false;
+      sec.querySelectorAll('.item').forEach(it => {
+        const hit = !term || it.textContent.toLowerCase().includes(term);
+        it.classList.toggle('hidden', !hit);
+        if (hit) any = true;
+      });
+      sec.classList.toggle('hidden', !any);
+    });
+  });
+</script>
+</body>
+</html>
